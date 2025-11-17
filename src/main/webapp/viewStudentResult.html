@@ -1,0 +1,88 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Details</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: url('https://images.unsplash.com/photo-1543269865-cbf427effbad') no-repeat center center fixed;
+      background-size: cover;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      animation: fadeIn 1.5s ease;
+    }
+
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+    .details-box {
+      background-color: rgba(255, 255, 255, 0.95);
+      padding: 30px 50px;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+      animation: slideIn 1s ease;
+    }
+
+    @keyframes slideIn {
+      from { transform: translateY(30px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    h2 {
+      text-align: center;
+      color: #34495e;
+    }
+
+    table {
+      width: 100%;
+      margin-top: 15px;
+      border-collapse: collapse;
+    }
+
+    td {
+      padding: 8px 12px;
+      border-bottom: 1px solid #ccc;
+    }
+
+    .home-btn {
+      display: block;
+      margin: 20px auto 0;
+      text-align: center;
+      padding: 10px 25px;
+      background-color: #3498db;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+      transition: background-color 0.3s ease;
+    }
+
+    .home-btn:hover {
+      background-color: #2980b9;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="details-box">
+    <h2>Student Details</h2>
+    <table>
+      <tr><td><strong>ID:</strong></td><td>101</td></tr>
+      <tr><td><strong>Name:</strong></td><td>Vishwa K</td></tr>
+      <tr><td><strong>Father Name:</strong></td><td>Ramesh K</td></tr>
+      <tr><td><strong>Mother Name:</strong></td><td>Sarita K</td></tr>
+      <tr><td><strong>Gender:</strong></td><td>Male</td></tr>
+      <tr><td><strong>DOB:</strong></td><td>2000-01-01</td></tr>
+      <tr><td><strong>Email:</strong></td><td>vishwa@example.com</td></tr>
+      <tr><td><strong>Address:</strong></td><td>Bangalore</td></tr>
+      <tr><td><strong>Contact No:</strong></td><td>9876543210</td></tr>
+      <tr><td><strong>Marks:</strong></td><td>95</td></tr>
+    </table>
+    <a href="index.html" class="home-btn">Back to Home</a>
+  </div>
+
+</body>
+</html>

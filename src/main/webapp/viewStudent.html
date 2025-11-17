@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>View Student</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: url('images/SL.031121.41400.47.jpg');
+      background-size: cover;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .form-container {
+      background-color: rgba(255, 255, 255, 0.95);
+      padding: 30px 40px;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+      width: 400px;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      font-weight: bold;
+    }
+    input[type="text"] {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+    .button-group {
+      display: flex;
+      justify-content: space-between;
+    }
+    .button {
+      width: 48%;
+      padding: 12px;
+      font-size: 16px;
+      font-weight: bold;
+      border: none;
+      border-radius: 6px;
+      color: white;
+      cursor: pointer;
+    }
+    .view-btn {
+      background-color: #2980b9;
+    }
+    .view-btn:hover {
+      background-color: #2471a3;
+    }
+    .back-btn {
+      background-color: #2980b9;
+    }
+    .back-btn:hover {
+      background-color: #2471a3;
+    }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <h2>View Student</h2>
+    <form action="viewStudent" method="post">
+      <input type="text" name="studentId" placeholder="Enter Student ID" required>
+      <div class="button-group">
+        <input type="submit" value="View Student" class="button view-btn">
+        <button type="button" class="button back-btn" onclick="window.location.href='index.html'">Back</button>
+      </div>
+    </form>
+  </div>
+</body>
+</html>

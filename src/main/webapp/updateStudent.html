@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Update Student Details</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: url('images/56957.jpg');
+      background-size: cover;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .form-container {
+      background-color: rgba(255, 255, 255, 0.95);
+      padding: 30px 40px;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+      width: 400px;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      font-weight: bold;
+    }
+    input[type="text"], input[type="email"], input[type="date"] {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+    .button-group {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 15px;
+    }
+    .button {
+      width: 48%;
+      padding: 12px;
+      font-size: 16px;
+      font-weight: bold;
+      border: none;
+      border-radius: 6px;
+      color: white;
+      cursor: pointer;
+      text-align: center;
+    }
+    .update-btn {
+      background-color: #e67e22;
+    }
+    .update-btn:hover {
+      background-color: #d35400;
+    }
+    .back-btn {
+      background-color: #e67e22;
+    }
+    .back-btn:hover {
+      background-color: #d35400;
+    }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Update Student Details</h2>
+    <form action="updateStudent" method="post">
+      <input type="text" name="studentId" placeholder="Student ID (required)" required>
+      <input type="text" name="studentName" placeholder="Student Name">
+      <input type="text" name="fatherName" placeholder="Father Name">
+      <input type="text" name="motherName" placeholder="Mother Name">
+      <input type="text" name="gender" placeholder="Gender">
+      <input type="text" name="dob" placeholder="Date of Birth">
+      <input type="email" name="email" placeholder="Email">
+      <input type="text" name="address" placeholder="Address">
+      <input type="text" name="contactNo" placeholder="Contact Number">
+      <input type="text" name="marks" placeholder="Marks">
+      <div class="button-group">
+        <input type="submit" value="Update Student" class="button update-btn">
+        <button type="button" class="button back-btn" onclick="window.location.href='index.html'">Back</button>
+      </div>
+    </form>
+  </div>
+</body> 
+</html>
